@@ -1,0 +1,6 @@
+{
+    "version":  "1.158.0",
+    "build":  211,
+    "url":  "https://raw.githubusercontent.com/MAXimator70/maxup-download/main/MaxUp.apk",
+    "notes":  "- Live-Puls ohne große Lücken: Auf der Seite „Puls“ im Krafttraining fehlten Werte, solange das iPhone gesperrt war. MaxUp rechnet jetzt auch die Werte ein, die die Apple Watch nachliefert – in der Kurve, bei „Zeit in Zonen“ und bei „Je Übung“\n- „Zeit in Zonen“ stimmt auch live: Die Zeit wurde während des Trainings zu kurz gezählt\n- Puls je Übung nach dem Training: Die Seite „Pulsbereich“ zeigt im Krafttraining unter der Kurve Durchschnitt und Höchstwert für jede Übung\n- Zonennamen in einer Zeile: „Fettverbrennung“ wird auf der Seite „Puls“ nicht mehr getrennt"
+}

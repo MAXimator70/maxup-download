@@ -1,0 +1,6 @@
+{
+    "version":  "1.168.1",
+    "build":  229,
+    "url":  "https://raw.githubusercontent.com/MAXimator70/maxup-download/main/MaxUp.apk",
+    "notes":  "- Split-Tabelle: Hat ein Training keine Höhendaten, entfallen die Höhenmeter, statt überall 0 zu zeigen"
+}
